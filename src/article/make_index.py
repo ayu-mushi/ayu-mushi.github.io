@@ -14,7 +14,7 @@ import tempfile
 import subprocess
 import sys
 
-# build/article下の全てのhtmlファイルをリストとして取得
+# docs/article下の全てのhtmlファイルをリストとして取得
 # → pubdateの無いものや、下書きのものを取り除く (下書きのものには、pubdateを指定しないようにした。)
 # → pubdate順にソート
 # → タイトル、説明、を抽出
@@ -24,11 +24,11 @@ import sys
 # 【使い方】
 # $ python src/article/make_index.py > src/article/index.mdk
 
-article_dir = "build/article/"
-pdf_dir = "build/article/pdf/"
+article_dir = "docs/article/"
+pdf_dir = "docs/article/pdf/"
 
 files = glob.glob(article_dir + "*.html")
-files.remove("build/article/index.html")
+files.remove(article_dir + "index.html")
 
 def readContent(path):
   f = open(path)
