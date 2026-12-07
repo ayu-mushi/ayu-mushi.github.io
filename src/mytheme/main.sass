@@ -34,6 +34,13 @@ main
 
 .footnotes
   height: 100%
+  margin-left: 160px
+  padding: 0px 10px 10px 20px
+
+// 新しい madoko は脚注を main の中に出すので、main 側の余白と二重にならないようにする
+main .footnotes
+  margin-left: 0
+  padding-left: 0
 
 header
   height: 100%

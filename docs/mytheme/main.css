@@ -37,6 +37,10 @@ main {
   margin-left: 160px;
   padding: 0px 10px 10px 20px; }
 
+main .footnotes {
+  margin-left: 0;
+  padding-left: 0; }
+
 header {
   height: 100%;
   margin-left: 160px;
