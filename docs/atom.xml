@@ -1,20 +1,23 @@
 
 <feed xmlns="http://www.w3.org/2005/Atom"
-xml:lang="en"
-xml:base="http://www.example.org">
+xml:lang="ja"
+xml:base="https://ayu-mushi.github.io/">
 <id>https://ayu-mushi.github.io</id>
 <title>ayu-mushi's website</title>
-<updated>time.struct_time(tm_year=2026, tm_mon=12, tm_mday=7, tm_hour=22, tm_min=54, tm_sec=24, tm_wday=0, tm_yday=341, tm_isdst=0)</updated>
+<updated>2026-12-07T00:00:00+09:00</updated>
+<author><name>ayu-mushi</name></author>
 <link href="https://ayu-mushi.github.io" />
+<link rel="self" href="https://ayu-mushi.github.io/atom.xml" />
 
 
 <entry>
 <id>https://ayu-mushi.github.io/article/on_concentration.html</id>
 <title>集中力について</title>
 <link href="https://ayu-mushi.github.io/article/on_concentration.html" />
-<updated>2018-06-08</updated>
+<published>2018-06-08T00:00:00+09:00</published>
+<updated>2026-12-07T00:00:00+09:00</updated>
 <summary>集中のためにXMonadなどをいじる</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/on_concentration.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -212,9 +215,10 @@ main <span style="color:blue">=</span> <span style="color:blue">do</span>
 <id>https://ayu-mushi.github.io/article/varieties_of_design.html</id>
 <title>進化、伝統、理性 〜色々なデザイン、最適化</title>
 <link href="https://ayu-mushi.github.io/article/varieties_of_design.html" />
-<updated>2018-05-05</updated>
+<published>2018-05-05T00:00:00+09:00</published>
+<updated>2018-05-31T00:00:00+09:00</updated>
 <summary>本能によるデザイン、伝統によるデザイン、経験によるデザイン、理性によるデザイン、機械学習によるデザインなど色々な制作、最適化の手法の段階を叙述し、まとめる。</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/varieties_of_design.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -508,9 +512,10 @@ main <span style="color:blue">=</span> <span style="color:blue">do</span>
 <id>https://ayu-mushi.github.io/article/2018-first-half-of.html</id>
 <title>2018年前半の日記</title>
 <link href="https://ayu-mushi.github.io/article/2018-first-half-of.html" />
-<updated>2018-04-30</updated>
+<published>2018-04-30T00:00:00+09:00</published>
+<updated>2018-06-03T00:00:00+09:00</updated>
 <summary>日記</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/2018-first-half-of.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -760,9 +765,10 @@ onにしたはずなんだけどなあ。
 <id>https://ayu-mushi.github.io/article/beginning-of-2018.html</id>
 <title>2018年にやりたいこと</title>
 <link href="https://ayu-mushi.github.io/article/beginning-of-2018.html" />
-<updated>2018-04-30</updated>
+<published>2018-04-30T00:00:00+09:00</published>
+<updated>2018-05-08T00:00:00+09:00</updated>
 <summary>遅すぎた抱負</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/beginning-of-2018.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -962,9 +968,10 @@ esac</code></pre>
 <id>https://ayu-mushi.github.io/article/2017-first-half-of.html</id>
 <title>2017年前半の日記</title>
 <link href="https://ayu-mushi.github.io/article/2017-first-half-of.html" />
-<updated>2018-04-29</updated>
+<published>2018-04-29T00:00:00+09:00</published>
+<updated>2018-05-05T00:00:00+09:00</updated>
 <summary>日記</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/2017-first-half-of.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -1442,9 +1449,10 @@ attraction.&#8221;<span data-line="340"></span> へぇ、じゃあ子供は性�
 <id>https://ayu-mushi.github.io/article/2016-later.html</id>
 <title>2016後半の日記</title>
 <link href="https://ayu-mushi.github.io/article/2016-later.html" />
-<updated>2018-04-23</updated>
+<published>2018-04-23T00:00:00+09:00</published>
+<updated>2018-04-29T00:00:00+09:00</updated>
 <summary>日記</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/2016-later.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -1574,9 +1582,10 @@ attraction.&#8221;<span data-line="340"></span> へぇ、じゃあ子供は性�
 <id>https://ayu-mushi.github.io/article/instead-of-makefile.html</id>
 <title>Makefile っぽいことをシェルコマンドでする</title>
 <link href="https://ayu-mushi.github.io/article/instead-of-makefile.html" />
-<updated>2018-04-08</updated>
+<published>2018-04-08T00:00:00+09:00</published>
+<updated>2018-04-08T00:00:00+09:00</updated>
 <summary>Makefileは便利ですが、ファイル構造が複雑な場合(正規表現でも使わないと書けないときとか)など、自分でああいう動きをやりたいときがあります。</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/instead-of-makefile.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -1706,9 +1715,10 @@ done</code></pre>
 <id>https://ayu-mushi.github.io/article/book_report.html</id>
 <title>読んだ本の感想文  八木沢『分析哲学入門』など</title>
 <link href="https://ayu-mushi.github.io/article/book_report.html" />
-<updated>2017-11-26</updated>
+<published>2017-11-26T00:00:00+09:00</published>
+<updated>2018-03-29T00:00:00+09:00</updated>
 <summary>八木沢『分析哲学入門』など</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/book_report.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -1881,9 +1891,10 @@ done</code></pre>
 <id>https://ayu-mushi.github.io/article/2017-later.html</id>
 <title>2017後半の日記</title>
 <link href="https://ayu-mushi.github.io/article/2017-later.html" />
-<updated>2017-11-01</updated>
+<published>2017-11-01T00:00:00+09:00</published>
+<updated>2026-12-07T00:00:00+09:00</updated>
 <summary>日記</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/2017-later.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -2658,9 +2669,10 @@ Now, Dennett has never claimed to be trying to build any sort of grand unified s
 <id>https://ayu-mushi.github.io/article/w3m.html</id>
 <title>自分が使ってるw3mの設定と拡張</title>
 <link href="https://ayu-mushi.github.io/article/w3m.html" />
-<updated>2017-04-08</updated>
+<published>2017-04-08T00:00:00+09:00</published>
+<updated>2017-04-08T00:00:00+09:00</updated>
 <summary>テキストブラウザw3mの設定や拡張などを紹介します。ページごとにメモを取る、ページのはてなブックマーク情報を見る、ダウンロードしたPDFファイルの履歴、カーソルが載ってる単語から英単語辞書を引くなど。</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/w3m.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -2859,9 +2871,10 @@ W3M_CURRENT_COLUMN=15</code></pre>
 <id>https://ayu-mushi.github.io/article/ubuntu-setup.html</id>
 <title>Ubuntuのセッティング</title>
 <link href="https://ayu-mushi.github.io/article/ubuntu-setup.html" />
-<updated>2016-12-10</updated>
+<published>2016-12-10T00:00:00+09:00</published>
+<updated>2018-05-08T00:00:00+09:00</updated>
 <summary>セッティング</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/ubuntu-setup.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -3197,9 +3210,10 @@ sudoを使えるユーザでログインすることが重要。そして以下�
 <id>https://ayu-mushi.github.io/article/lattice-and-order.html</id>
 <title>束と順序集合</title>
 <link href="https://ayu-mushi.github.io/article/lattice-and-order.html" />
-<updated>2016-10-06</updated>
+<published>2016-10-06T00:00:00+09:00</published>
+<updated>2018-04-09T00:00:00+09:00</updated>
 <summary>束</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/lattice-and-order.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
@@ -3689,9 +3703,10 @@ Davey and Priestley, 2002" class="bibref localref" style="target-element:bibitem
 <id>https://ayu-mushi.github.io/article/new-site-is-started.html</id>
 <title>Madokoでサイト作りました</title>
 <link href="https://ayu-mushi.github.io/article/new-site-is-started.html" />
-<updated>2016-10-05</updated>
+<published>2016-10-05T00:00:00+09:00</published>
+<updated>2017-09-23T00:00:00+09:00</updated>
 <summary>アカデミック文書に適したMarkdownプロセッサーMadokoを使用しサイトを作った</summary>
-<content type="html"><![CDATA[ <!DOCTYPE html>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/new-site-is-started.html"><![CDATA[ <!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8" />

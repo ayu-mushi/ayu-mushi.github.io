@@ -114,29 +114,39 @@ Author: ayu-mushi
 def all_to_rss(doc_list):
     index_template_mdk = u"""
 <feed xmlns="http://www.w3.org/2005/Atom"
-xml:lang="en"
-xml:base="http://www.example.org">
+xml:lang="ja"
+xml:base="https://ayu-mushi.github.io/">
 <id>https://ayu-mushi.github.io</id>
 <title>ayu-mushi's website</title>
 <updated>{{site_update}}</updated>
+<author><name>ayu-mushi</name></author>
 <link href="https://ayu-mushi.github.io" />
+<link rel="self" href="https://ayu-mushi.github.io/atom.xml" />
 
 {% for doc in doc_list %}
 <entry>
 <id>https://ayu-mushi.github.io/article/{{doc.file_base}}</id>
-<title>{{doc.title}}</title>
+<title>{{doc.title|e}}</title>
 <link href="https://ayu-mushi.github.io/article/{{doc.file_base}}" />
-<updated>{{doc.pubdate}}</updated>
-<summary>{{doc.description}}</summary>
-<content type="html"><![CDATA[ {{doc.content}}  ]]> </content>
+<published>{{rfc3339(doc.pubdate)}}</published>
+<updated>{{rfc3339(doc["update"])}}</updated>
+<summary>{{doc.description|e}}</summary>
+<content type="html" xml:base="https://ayu-mushi.github.io/article/{{doc.file_base}}"><![CDATA[ {{doc.content}}  ]]> </content>
 </entry>
 {% endfor %}
 
 </feed>
 """
 
+    # Atom の日時は RFC 3339 形式。記事の日付には時刻がないので、日本時間の0時とする
+    def rfc3339(d):
+        return d.strftime("%Y-%m-%d") + "T00:00:00+09:00"
+
+    # フィード全体の更新日時は、いちばん新しい記事の更新日にする(ビルドするたびに変わらないように)
+    site_update = rfc3339(max(doc["update"] for doc in doc_list))
+
     t = Template(index_template_mdk)
-    print(t.render(doc_list=doc_list, site_update=time.localtime()).encode("utf-8"))
+    print(t.render(doc_list=doc_list, site_update=site_update, rfc3339=rfc3339).encode("utf-8"))
 
 # RSS Atom
 # def all_to_rss(doc_list):
